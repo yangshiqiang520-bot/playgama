@@ -1,0 +1,17 @@
+{
+  "name": "playgama",
+  "version": "1.0.0",
+  "description": "Playgama - Free Online Games",
+  "scripts": {
+    "build": "echo 'No build step required for static site'",
+    "vercel-build": "echo 'No build step required for static site'"
+  },
+  "keywords": [
+    "games",
+    "online",
+    "playgama"
+  ],
+  "author": "",
+  "license": "MIT"
+}
+
